@@ -1,0 +1,3 @@
+# Mensa Online Wiki
+
+Initializing...
